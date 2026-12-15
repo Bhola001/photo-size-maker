@@ -115,7 +115,7 @@ Open `index.html` in your browser or use the Live Server extension in VS Code.
 ## 🌐 Live Demo
 
 
-https://Bhola001.github.io/photo-size-maker/
+https://Bhola001.github.io/photo-size-maker
 
 ## 🔒 Privacy
 
@@ -138,11 +138,5 @@ Bhola Kumar
 GitHub: https://github.com/Bhola001
 
 
-## 📄 License
-
-
-This project is available under the MIT License.
-
----
 
 ⭐ If you find this project useful, consider giving it a star!
