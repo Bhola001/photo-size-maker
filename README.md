@@ -115,8 +115,7 @@ Open `index.html` in your browser or use the Live Server extension in VS Code.
 ## 🌐 Live Demo
 
 
-Add your GitHub Pages URL here after deployment.
-
+https://bhola001.github.io/photo-size-maker/
 
 ## 🔒 Privacy
 
