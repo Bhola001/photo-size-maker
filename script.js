@@ -393,18 +393,6 @@ $("flipBtn").onclick=()=>{
     render();
 };
 
-document.querySelectorAll(".swatch").forEach(button=>{
-    button.onclick=()=>{
-        bg=button.dataset.bg;
-        render();
-    };
-});
-
-$("customBg").oninput=e=>{
-    bg=e.target.value;
-    render();
-};
-
 [
     "width","height","unit","zoom",
     "brightness","contrast","dpi"
@@ -448,3 +436,4 @@ $("resetBtn").onclick=()=>{
 };
 
 updateSheet();
+
