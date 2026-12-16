@@ -243,24 +243,6 @@ input[type=range] {
     justify-content: space-between;
 }
 
-.swatches {
-    display: flex;
-    gap: 10px;
-    align-items: center;
-}
-
-.swatch {
-    width: 27px;
-    height: 27px;
-    border-radius: 50%;
-    background: white;
-    border: 1px solid #ccc;
-    cursor: pointer;
-}
-
-.swatch.blue { background: #dbeafe; }
-.swatch.sky { background: #bfdbfe; }
-.swatch.rose { background: #fee2e2; }
 
 .tools {
     display: flex;
